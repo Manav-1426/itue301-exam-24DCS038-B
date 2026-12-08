@@ -83,6 +83,7 @@ body {
 
 .form-card h2 {
   margin-bottom: 1rem;
+  color: #111827;
 }
 
 .form-card form {
@@ -94,6 +95,7 @@ body {
 .form-card label {
   font-weight: 600;
   font-size: 0.9rem;
+  color: #374151;
 }
 
 .form-card input,
@@ -103,6 +105,8 @@ body {
   border: 1px solid #d1d5db;
   border-radius: 6px;
   font-size: 1rem;
+  background-color: #ffffff;
+  color: #111827;
 }
 
 .form-card button[type='submit'] {
