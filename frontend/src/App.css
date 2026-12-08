@@ -140,7 +140,7 @@ body {
 
 .parcel-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
   gap: 1.25rem;
 }
 
@@ -158,7 +158,12 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
   gap: 0.5rem;
+}
+
+.parcel-card-header strong {
+  word-break: break-all;
 }
 
 .parcel-tags {
